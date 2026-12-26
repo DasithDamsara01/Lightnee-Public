@@ -1,2 +1,2 @@
 /*! Lightnee • © 2026 Dasith Damsara */
-export const PUSH={url:"",vapid:""};
+export const PUSH={url:"https://lightnee-spark.dasithdamsara01.workers.dev",vapid:"BHt9dkkmmVrq09YKid2Dc6wZAdWcCveGLMqlswYphPpHruhQq6sHZiaX0Alb7Diug8BGuT5d-Vulbb1K3rIIb0o"};
